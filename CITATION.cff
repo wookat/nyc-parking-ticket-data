@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and link to https://tickets.zalize.com/data."
+title: "NYC Parking Ticket Data: Aggregated hearing outcomes and ticket volumes"
+type: dataset
+authors:
+  - name: "NYC Ticket Odds"
+    website: "https://tickets.zalize.com"
+repository-code: "https://github.com/wookat/nyc-parking-ticket-data"
+url: "https://tickets.zalize.com/data"
+license-url: "https://github.com/wookat/nyc-parking-ticket-data#license"
+keywords:
+  - nyc
+  - open-data
+  - parking
+  - parking-tickets
+  - civic-tech
+  - dataset
+abstract: >-
+  Aggregated statistics on New York City parking and camera violations,
+  built from NYC Open Data (Open Parking and Camera Violations, nc67-uf89;
+  Parking Violations Issued, pvqr-7yc4). Covers 26.9M hearing records:
+  dismissal rates, fine reductions, and ticket volumes by violation type,
+  borough, and year. Aggregated only - no personal information.
+version: "2025.1"
+date-released: "2026-08-04"

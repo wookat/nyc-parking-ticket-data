@@ -2,6 +2,12 @@
 
 Aggregated statistics on NYC parking & camera violations — hearing dismissal rates, fine reductions, and ticket volumes by violation type, borough, and year.
 
+**Powered by [NYC Ticket Odds](https://tickets.zalize.com)** — a free NYC parking/camera ticket appeal helper: look up dismissal rates for your violation, generate an appeal statement, set deadline reminders. No sign-up, 11 languages.
+
+NYC issues **~16.1 million tickets a year**, but only **~14%** ever reach an adjudicated hearing — and of those that do, **26.3% are dismissed**. Full 2025 report: https://tickets.zalize.com/data
+
+![NYC tickets issued vs. hearing dismissal rate, 2016-2025](docs/annual-overview.png)
+
 Built from [NYC Open Data](https://opendata.cityofnewyork.us/) (Open Parking and Camera Violations, dataset `nc67-uf89`, and Parking Violations Issued, `pvqr-7yc4`). Underlying data is public domain.
 
 ## Highlights (FY2025)
